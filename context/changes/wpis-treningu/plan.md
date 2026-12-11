@@ -67,6 +67,6 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Suma na stronie i test przechodzą w pełnym zestawie
-- [x] 1.2 Starter suma i linia w CLAUDE.md istnieją
-- [x] 1.3 src/odpowiedz.js bez zmian względem 5434179
+- [x] 1.1 Suma na stronie i test przechodzą w pełnym zestawie — 767b875
+- [x] 1.2 Starter suma i linia w CLAUDE.md istnieją — 767b875
+- [x] 1.3 src/odpowiedz.js bez zmian względem 5434179 — 767b875
