@@ -54,6 +54,11 @@ Zmienia układ: nie
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: Gałąź ma wcześniejszy commit 5434179, który zmienił src/odpowiedz.js; ta faza go nie zmienia
+  - **Why**: Commit powstał przed kawałkiem; właściciel kazał zostawić go bez zmian (C4 pilnuje, że plik jest taki sam)
+  - **Criteria**: C4
+  - **Files**: `src/odpowiedz.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
@@ -62,6 +67,6 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Suma na stronie i test przechodzą w pełnym zestawie
-- [ ] 1.2 Starter suma i linia w CLAUDE.md istnieją
-- [ ] 1.3 src/odpowiedz.js bez zmian względem 5434179
+- [x] 1.1 Suma na stronie i test przechodzą w pełnym zestawie
+- [x] 1.2 Starter suma i linia w CLAUDE.md istnieją
+- [x] 1.3 src/odpowiedz.js bez zmian względem 5434179

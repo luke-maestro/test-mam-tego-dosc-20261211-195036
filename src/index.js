@@ -6,10 +6,15 @@ export const TRENINGI = [
   { data: "2026-12-10", rodzaj: "rower", minuty: 55 },
 ];
 
+export function suma(treningi) {
+  return treningi.reduce((razem, t) => razem + t.minuty, 0);
+}
+
 export function strona(treningi) {
   const wiersze = treningi.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
   return `<!doctype html><html lang="pl"><meta charset="utf-8"><title>Dziennik treningów</title>` +
-    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul></html>`;
+    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul>` +
+    `<p id="suma">Razem: ${suma(treningi)} min</p></html>`;
 }
 
 export default {
