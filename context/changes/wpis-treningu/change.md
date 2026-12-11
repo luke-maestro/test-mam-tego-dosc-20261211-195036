@@ -1,7 +1,7 @@
 ---
 change_id: wpis-treningu
 title: Suma minut pod listą treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -79,3 +79,10 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-11 19:54 · krok: implement · powód: odmowa uprawnień: Bash: S=/tmp/przebieg-rozmowy-gm6v1d7h/grupa-1/publikacja-bez-wlaczenia/stan/skille-krokow/43498c3db0618dfa/.claude/skills/goal-implement/scripts/phase_entries.py; python3 $S plan-change wpis-treningu 1 --what "Gałąź ma wcześniejszy commit 5434179, który zmienił src/odpowiedz.js; … · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/wpis-treningu/reviews/impl-review.md
+
+- F1 — Buffer w odpowiedzi strony może nie istnieć w prawdziwym Workerze (WARNING, src/odpowiedz.js:3): AUTO-FIX (normalne używanie): `html()` woła `Buffer.byteLength`, a `wrangler.toml` nie ma flagi `nodejs_compat`; na wdrożonej stronie `/` odpowiada błędem 500 (scenariusz kroki 1 i 2, C3), a poprawka mieści się w intencji i nie rusza `src/odpowiedz.js` ani `## Wdrożenie`. · commit 823921f
+- F2 — `suma` przy `minuty` innym niż liczba (OBSERVATION, src/index.js:9-11): AUTO-SKIP (przypadek szczególny): `minuty` inne niż liczba mogłoby się pojawić tylko po błędnym ręcznym dopisie do stałej listy `TRENINGI`; intencja ani kryteria o tym nie mówią.
