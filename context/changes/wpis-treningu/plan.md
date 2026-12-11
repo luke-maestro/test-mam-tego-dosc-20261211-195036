@@ -58,6 +58,10 @@ Zmienia układ: nie
   - **Why**: Commit powstał przed kawałkiem; właściciel kazał zostawić go bez zmian (C4 pilnuje, że plik jest taki sam)
   - **Criteria**: C4
   - **Files**: `src/odpowiedz.js`
+- **PC2 (Phase 1)**: Poprawka z przeglądu: flaga `nodejs_compat` w `wrangler.toml`
+  - **Why**: `src/odpowiedz.js` (commit 5434179) używa globalnego `Buffer`, którego Worker bez tej flagi nie ma; bez niej `/` odpowiada błędem 500 i suma nie jest widoczna (impl-review F1)
+  - **Criteria**: C3
+  - **Files**: `wrangler.toml`
 
 ## Progress
 
