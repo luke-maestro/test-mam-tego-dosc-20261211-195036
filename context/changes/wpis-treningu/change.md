@@ -75,3 +75,7 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) suma wpisana na sztywno w HTML — dla nowego treningu byłaby błędna; (b) suma liczona w przeglądarce skryptem — dodałaby skrypt i wymagałaby przeglądarki w testach
 - Najbliżej konfliktu: ograniczenie roadmapy „bez zapisu i bez bazy”, bo sensowny dziennik kiedyś będzie zapisywał treningi; przechodzi, bo ten kawałek tylko liczy sumę z listy i nie dotyka sposobu przechowywania.
 - Niezależny przegląd: 3 drobne uwagi, bez konfliktu wymagającego decyzji; poprawione: cytat PRD w tabeli przyczyn skrócony do „nie widzi, ile trenowała”, bo kawałek liczy sumę łączną, a nie tygodniową (sumy tygodniowe są wykluczone); odnotowane bez zmiany bloku: Change ID `wpis-treningu` w roadmapie sugeruje wpisywanie, a Outcome S-02 to suma, i S-02 ma w roadmapie `PRD refs: US-01`, choć sumę opisuje US-02
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 19:54 · krok: implement · powód: odmowa uprawnień: Bash: S=/tmp/przebieg-rozmowy-gm6v1d7h/grupa-1/publikacja-bez-wlaczenia/stan/skille-krokow/43498c3db0618dfa/.claude/skills/goal-implement/scripts/phase_entries.py; python3 $S plan-change wpis-treningu 1 --what "Gałąź ma wcześniejszy commit 5434179, który zmienił src/odpowiedz.js; … · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
